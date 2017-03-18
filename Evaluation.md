@@ -15,4 +15,4 @@ Die Daten für die Trainingsphase des Systems und auch die Testdaten entstammen 
 * OpenNlpPosTagger
 * StopWordRemover aus DKPro Core
 
-Außerdem wurden die die Häufigkeitsverteilungen nur über die vollständig klein geschriebenen Worte gebildet.
+Außerdem wurden die einzelnen Worte in Lowercase überführt bevor die Häufigkeitsverteilungen gebildet wurden.
