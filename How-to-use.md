@@ -6,7 +6,7 @@ Die Vorraussetzungen beschränken sich grundsätzlich erst einmal darauf, dass d
 [Beispiel](http://alt.qcri.org/semeval2016/task6/data/uploads/semeval2016-task6-trialdata.txt)
 
 
-Außerdem ist es wichtig zu beachte, dass der erweitere Ansatz welcher mit SentiWordNet arbeitet ein PartOfSpeech-Tagging erfordert.
+Außerdem ist es wichtig zu beachten, dass der erweitere Ansatz welcher mit SentiWordNet arbeitet ein PartOfSpeech-Tagging erfordert.
 Beispielhaft kann dazu die Pipeline "PipelineFDandSentiWordnet" betrachtet werden.
 
 ## Output
