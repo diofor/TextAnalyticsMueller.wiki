@@ -14,3 +14,7 @@ Diese Werte werden dann in eine Verteilung über die einzelnen Worte umgewandelt
 Die so erhaltenen Werte werden nun einfach addiert und die wahrscheinlichste Klasse lässt sich einfach über das Maximum ablesen.
 ![Beispiel3](https://github.com/diofor/TextAnalyticsMueller/blob/master/Sprachtechnologie%20Vortrag%20Beispiel%203.png)
 
+### SentiWordNet
+Die Bestimmung des Sentiments wird noch durch einen weiteren Faktor verfeinert. Wenn sich die beiden Sentiments mit den höchsten Werten nur um 40% unterscheiden gehen wir davon aus, dass die Aussagekraft der reinen Häufigkeitsverteilung nicht stark genug ist.
+Um hier bessere Ergebnisse zu erzielen wird in dem eben genannten Fall ein Korrekturfaktor mit Hilfe von [SentiWordNet](http://sentiwordnet.isti.cnr.it) gebildet. 
+![SentiWordNet Erklärung](https://github.com/diofor/TextAnalyticsMueller/blob/master/Sprachtechnologie%20Vortrag%20SentiWordNet.png)
