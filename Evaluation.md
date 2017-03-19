@@ -1,6 +1,7 @@
 # Evaluation
 
 ## Performance
+FD steht in diesem Kontext für FrequencyDistribution und nennt die Art des Ansatzes.
 ### Accuracy
 ![Accuracy](https://github.com/diofor/TextAnalyticsMueller/blob/master/Accuracy.png)
 ### F-Measure
